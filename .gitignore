@@ -38,3 +38,6 @@ Thumbs.db
 
 # Libros y manuales en PDF (se entregan por correo, no se publican)
 *.pdf
+
+# Notas y listas de ideas personales (no se publican)
+300 ideas de hobbies que pueden dejar plata.md
