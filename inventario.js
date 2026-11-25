@@ -225,7 +225,7 @@
         var wa = aviso.querySelector('[data-agotado-wa]');
         if (wa) {
           var sku = body.getAttribute('data-sku');
-          wa.href = 'https://wa.me/573507402009?text=' + encodeURIComponent(
+          wa.href = 'https://wa.me/573018167782?text=' + encodeURIComponent(
             'Hola, quiero que me avisen cuando vuelva a estar disponible (SKU: ' + sku + ').'
           );
         }

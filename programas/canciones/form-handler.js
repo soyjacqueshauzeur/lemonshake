@@ -3,7 +3,7 @@
 const WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyZ4sfK_BZ5lhi7bZgjR8UomgQwmeogWNP95ASUJFRQ84VLHOF4z1eMJtOZ67i7U7WkWw/exec';
 
 // WhatsApp de Lemon Shake (código país + número, solo dígitos)
-const WHATSAPP_NUMBER = '573507402009';
+const WHATSAPP_NUMBER = '573018167782';
 
 const PAQUETES = {
     esencial: { nombre: 'Esencial · 1 género', precio: 29900, usd: '7,50' },

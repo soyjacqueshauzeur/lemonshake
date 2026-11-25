@@ -98,7 +98,7 @@ El padre es la llave. Un complemento solo existe si su padre tiene inventario.
 ```html
 <section class="t-aviso-agotado" id="tAgotado" hidden>
   <p class="t-aviso-agotado__title">Producto agotado por el momento</p>
-  <a data-agotado-wa href="https://wa.me/573507402009">Avísame cuando llegue</a>
+  <a data-agotado-wa href="https://wa.me/573018167782">Avísame cuando llegue</a>
 </section>
 ```
 
