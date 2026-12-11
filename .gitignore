@@ -41,3 +41,10 @@ Thumbs.db
 
 # Notas y listas de ideas personales (no se publican)
 300 ideas de hobbies que pueden dejar plata.md
+
+# Mercado Libre: material de creación local, no se publica
+# (solo se sube el sitio generado: páginas, assets, sitemap, robots y llms)
+mercadolibre/_build.py
+mercadolibre/README.md
+mercadolibre/categorias/
+WebApp Nobara - mercadolibre Afiliado/

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mercadolibre/categorias/
+
+Sitemap: https://lemonshake.shop/mercadolibre/sitemap.xml

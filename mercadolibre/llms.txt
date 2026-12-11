@@ -1,0 +1,19 @@
+# Lemon Shake · Mercado Libre
+
+> Selección de productos de Mercado Libre Colombia organizada por categoría. Cada ficha muestra el precio publicado y enlaza a la publicación oficial del vendedor. Lemon Shake es un sitio de recomendaciones con enlaces de afiliado; la compra se hace en Mercado Libre.
+
+Categorías: 2 · Productos publicados: 82
+
+## Categorías
+- [Bebé](https://lemonshake.shop/mercadolibre/bebe/) — 28 productos
+- [Hogar y muebles](https://lemonshake.shop/mercadolibre/hogar-y-muebles/) — 54 productos
+
+## Cómo se actualiza
+
+El contenido se genera desde los archivos de cada categoría. Un producto solo se publica si tiene precio, imagen y enlace de afiliado válido (https://meli.la/...).
+
+## Legal
+
+- [Términos y condiciones](https://lemonshake.shop/terminos.html)
+- [Política de privacidad](https://lemonshake.shop/privacidad.html)
+- [Divulgación de afiliación](https://lemonshake.shop/terminos.html#afiliacion)
