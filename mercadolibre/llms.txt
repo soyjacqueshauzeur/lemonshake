@@ -2,11 +2,17 @@
 
 > Selección de productos de Mercado Libre Colombia organizada por categoría. Cada ficha muestra el precio publicado y enlaza a la publicación oficial del vendedor. Lemon Shake es un sitio de recomendaciones con enlaces de afiliado; la compra se hace en Mercado Libre.
 
-Categorías: 2 · Productos publicados: 82
+Categorías: 8 · Productos publicados: 155
 
 ## Categorías
+- [Audífonos](https://lemonshake.shop/mercadolibre/audifonos/) — 13 productos
 - [Bebé](https://lemonshake.shop/mercadolibre/bebe/) — 28 productos
-- [Hogar y muebles](https://lemonshake.shop/mercadolibre/hogar-y-muebles/) — 54 productos
+- [Celulares y smartwatch](https://lemonshake.shop/mercadolibre/celulares-y-smartwatch/) — 12 productos
+- [Cocina](https://lemonshake.shop/mercadolibre/cocina/) — 25 productos
+- [Computación](https://lemonshake.shop/mercadolibre/computacion/) — 5 productos
+- [Electrodomésticos](https://lemonshake.shop/mercadolibre/electrodomesticos/) — 10 productos
+- [Herramientas](https://lemonshake.shop/mercadolibre/herramientas/) — 25 productos
+- [Hogar y muebles](https://lemonshake.shop/mercadolibre/hogar-y-muebles/) — 37 productos
 
 ## Cómo se actualiza
 
